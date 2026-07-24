@@ -1,0 +1,6 @@
+{
+  "name": "Koperasi Desa Merah Putih Desa Cikadut",
+  "description": "Microsite Resmi & Portal Pembukaan Koperasi Desa Merah Putih Desa Cikadut, Kec. Cimenyan, Kab. Bandung, Jawa Barat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
